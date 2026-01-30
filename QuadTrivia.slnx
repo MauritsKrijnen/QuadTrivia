@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="quadtrivia.client/quadtrivia.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="QuadTrivia.Server/QuadTrivia.Server.csproj" />
+</Solution>
