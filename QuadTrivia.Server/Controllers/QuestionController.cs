@@ -16,7 +16,10 @@ namespace QuadTrivia.Server.Controllers
 
                 // Format into a question model
                 QuestionName = "Test question?",
-                Options = ["Yes", "No", "Maybe", "Unlikely"],
+                Option1 = "Yes",
+                Option2 = "No",
+                Option3 = "Maybe",
+                Option4 = "Unlikely",
                 Anwser = "Yes"
 
             })
